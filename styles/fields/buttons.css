@@ -1,0 +1,31 @@
+button {
+    all: unset;
+
+    font-weight: 500;
+    color: var(--text-highlight);
+    padding: 1.2rem 2.4rem;
+    border-radius: .8rem;
+
+    cursor: pointer;
+
+    &.btn-primary {
+        background-color: var( --text-highlight);
+        color: var(--surface-primary);
+
+        &:hover, &:focus {
+            background-color: var(--stroke-highlight);
+        }
+    }
+
+    &.btn-secondary {
+        margin-left: auto;
+
+        color: var(--text-highlight);
+        border: 1px solid var(--text-highlight);
+
+         &:hover, &:focus {
+            color: var(--semantic-error);
+            outline: .4rem solid var(--surface-secondary);
+        }
+    }
+}
